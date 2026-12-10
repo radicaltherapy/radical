@@ -30,6 +30,9 @@
       body { background: white; }
     }
   </style>
+  <script data-forgeweb-analytics>window.FW_ANALYTICS={"site": "radical", "collector": "https://forgeweb-analytics.forgeweb-analytics-worker.workers.dev/collect"};
+/*! ForgeWeb Analytics | no cookies, no storage, no personal data */
+(function(w,d,n){var s=d.currentScript,c=w.FW_ANALYTICS||{};function a(k){return s&&s.getAttribute("data-"+k)}var t=c.site||a("site"),U=c.collector||a("collector"),L=c.local||(s&&s.hasAttribute("data-local"));if(!t||!U||n.webdriver)return;if(!L&&/^(localhost|127\.|\[::1\]|0\.0\.0\.0)/.test(location.hostname))return;function S(p){var l=location,q=new URLSearchParams(l.search),u={},r="";["source","medium","campaign","term","content"].forEach(function(k){var v=q.get("utm_"+k);if(v)u[k]=v.slice(0,100)});try{var h=new URL(d.referrer).hostname;if(h!==l.hostname)r=h}catch(e){}var b=JSON.stringify({s:t,p:p||l.pathname,r:r,u:u,w:screen.width});if(!(n.sendBeacon&&n.sendBeacon(U,new Blob([b],{type:"text/plain"}))))fetch(U,{method:"POST",body:b,keepalive:true,credentials:"omit"}).catch(function(){})}if(d.visibilityState==="prerender"){d.addEventListener("visibilitychange",function f(){if(d.visibilityState!=="prerender"){d.removeEventListener("visibilitychange",f);S()}})}else S();w.fwa=S})(window,document,navigator);</script>
 </head>
 <body class="bg-gray-50">
   <!-- Header -->
