@@ -129,3 +129,6 @@ dmypy.json
 .pyre/
 
 .DS_store
+
+# ForgeWeb admin is a local tool: cloned here, never committed or deployed.
+ForgeWeb/
