@@ -1,0 +1,53 @@
+{
+  "method": "WCAG sRGB relative luminance; solid colors, no opacity",
+  "pairs": [
+    {
+      "foreground": "Ink",
+      "background": "Paper",
+      "ratio": 13.74,
+      "AA_normal_text": true
+    },
+    {
+      "foreground": "Muted",
+      "background": "Paper",
+      "ratio": 5.89,
+      "AA_normal_text": true
+    },
+    {
+      "foreground": "Forest",
+      "background": "Paper",
+      "ratio": 6.4,
+      "AA_normal_text": true
+    },
+    {
+      "foreground": "Rust",
+      "background": "Paper",
+      "ratio": 5.75,
+      "AA_normal_text": true
+    },
+    {
+      "foreground": "White",
+      "background": "Forest",
+      "ratio": 7.09,
+      "AA_normal_text": true
+    },
+    {
+      "foreground": "White",
+      "background": "Rust",
+      "ratio": 6.37,
+      "AA_normal_text": true
+    },
+    {
+      "foreground": "Paper",
+      "background": "Ink",
+      "ratio": 13.74,
+      "AA_normal_text": true
+    },
+    {
+      "foreground": "Mint",
+      "background": "Ink",
+      "ratio": 11.49,
+      "AA_normal_text": true
+    }
+  ]
+}

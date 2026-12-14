@@ -1,0 +1,67 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="strict-origin-when-cross-origin"><title>Local vs. API: price the task, including the cleanup | Radical Therapy for Developers</title><meta name="description" content="Local staging review of Radical Therapy for Developers: local task-driven automation, practical guides and human-reviewed assistance."><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script><link rel="alternate" type="application/rss+xml" title="Survival Kit — published posts" href="../../survival-kit/feed.xml"></head><body><a class="skip" href="#main">Skip to content</a><div class="review">UNPUBLISHED REVIEW · Local prompt identity<a href="../../review.html">Review notes</a></div><header><div class="header-inner wrap"><a class="logo" href="../../" aria-label="Radical Therapy for Developers — home"><img src="../../assets/logo.svg" width="440" height="84" alt="Radical Therapy for Developers"></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button><nav class="nav" id="main-nav" aria-label="Main navigation"><a href="../../">Home</a><a href="../../survival-kit/" aria-current="page">Survival Kit</a><a href="../../book.html">Book</a><a href="../../teams/">Teams</a><a href="../../#about">About</a><a href="../../#newsletter">Newsletter</a></nav></div></header><main id="main" tabindex="-1"><article class="article-wrap wrap"><header class="article-header"><a class="text-link" href="../../survival-kit/">Survival Kit</a><p class="eyebrow">Tools and Stacks / How to Survive the AI Apocalypse</p><h1>Local vs. API: price the task, including the cleanup</h1><p class="article-deck">The model finished in seconds. Lovely. Now count the setup, review, corrections, and work the team actually accepted.</p><p class="article-meta">By Gregory Lind · About 5 min read · Draft updated <time datetime="2026-12-11">2026-12-11</time></p><div class="tag-list" aria-label="Tags"><a href="../../survival-kit/tag/costs/">costs</a><a href="../../survival-kit/tag/evaluation/">evaluation</a><a href="../../survival-kit/tag/automation/">automation</a></div><aside class="draft-note"><strong>Editorial draft — not published.</strong> Prepared for Gregory Lind’s review. Technical examples are not claimed as tested unless an actual test date is recorded.</aside><div class="test-status"><p><strong>Last tested:</strong> Not yet tested. Environment pending verification.</p><p>Source review: 2026-12-10. Reading time is an estimate at 200 words/minute, including code.</p></div><div class="media-links"><a href="#video">Video version</a><a href="draft.md" download>Download Markdown</a></div></header><div class="article-layout"><aside class="article-toc"><p class="eyebrow">In this guide</p><div class="toc">
+<ul>
+<li><a href="#what-did-we-actually-finish">What did we actually finish?</a></li>
+<li><a href="#put-the-missing-work-back-in-the-estimate">Put the missing work back in the estimate</a></li>
+<li><a href="#an-intentionally-made-up-month">An intentionally made-up month</a></li>
+<li><a href="#now-change-one-assumption">Now change one assumption</a></li>
+<li><a href="#choose-together-then-leave-room-to-change">Choose together, then leave room to change</a><ul>
+<li><a href="#the-therapists-review-the-budget">The therapists review the budget</a></li>
+</ul>
+</li>
+</ul>
+</div>
+</aside><div><div class="prose"><p>“It only cost a few cents.” Good news. How long did someone spend fixing it?</p>
+<p>In the book, I make the case that code review and helping a teammate count as work. The same applies when a model writes the first draft. A small API bill or a computer we already own can make the task look nearly free, while the person checking the result quietly disappears from the calculation.</p>
+<p>Let’s compare a defined job: suggesting a label for each short issue report. Use the same input set, acceptance criteria, and review process for each option. Start with a local open-weight model and open-source tooling where they fit. If a hosted model such as Claude is useful for the task, compare that too. The question is whether the whole workflow helps the team.</p>
+<p><strong>Testing status:</strong> the arithmetic below is an illustrative worksheet, not a measured workload or current provider quote. [CONFIRM WITH GREGORY LIND] Replace the assumptions with a recorded test before treating the example as advice about a particular setup.</p>
+<h2 id="what-did-we-actually-finish">What did we actually finish?</h2>
+<p>Choose a fixed set of examples and agree on what a good answer looks like. Mark each result as accepted, corrected, rejected, or failed. Record retries and reviewer time. Keep failed attempts in the denominator when calculating acceptance rate, and include their costs in the total. The invoice won’t forget the unsuccessful attempts just because the demo did.</p>
+<p>If you count a corrected result as accepted work, include the correction time and say so. Keep first-pass acceptance separate so the team can see where the effort went.</p>
+<p>A useful measure is total cost divided by accepted tasks. If none are accepted, report “no usable results,” not zero cost per result. Write down the acceptance rule first: a valid label may still be the wrong label.</p>
+<h2 id="put-the-missing-work-back-in-the-estimate">Put the missing work back in the estimate</h2>
+<p>For local work, include allocated hardware cost, energy, maintenance time, and review time. If the hardware is already owned, you can show a marginal-cost view with zero new hardware spending, but label it separately from a full-cost view.</p>
+<p>For an API workflow, include input and output usage at the quoted rate, any minimum commitments or other service charges, integration maintenance, and review time. Check whether caching, retries, or additional processing have separate billing rules in the actual provider's terms. Do not assume one provider's billing model applies to another.</p>
+<p>Use the same currency, period, and labor valuation for both. Capacity is a separate gate: if a workflow cannot meet the agreed deadline or data boundary, its calculated cost is not enough to make it suitable.</p>
+<h2 id="an-intentionally-made-up-month">An intentionally made-up month</h2>
+<p>Every number in this block is an assumption chosen to explain the calculation. These are not benchmarks, market prices, measured energy consumption, or promised savings.</p>
+<pre tabindex="0" aria-label="Code example"><code class="language-python">jobs = 1000
+hours = 20
+watts = 80
+currency_per_kwh = 0.20
+labor_per_hour = 30.00
+hardware_allocation = 25.00
+local_maintenance_hours = 0.50
+api_maintenance_hours = 0.25
+review_seconds_per_job = 15
+
+input_tokens = 600
+output_tokens = 100
+input_rate_per_million = 1.00
+output_rate_per_million = 3.00
+
+review = jobs * review_seconds_per_job / 3600 * labor_per_hour
+energy = watts / 1000 * hours * currency_per_kwh
+local = hardware_allocation + energy + local_maintenance_hours * labor_per_hour + review
+api_usage = jobs * (input_tokens * input_rate_per_million +
+                    output_tokens * output_rate_per_million) / 1_000_000
+api = api_usage + api_maintenance_hours * labor_per_hour + review
+
+print(f&quot;Local: {local:.2f}; API: {api:.2f}&quot;)
+# Arithmetic result for these assumptions: Local 165.32; API 133.40
+</code></pre>
+<p>Notice that we gave both paths the same review time. That is an assumption to test, not a courtesy we owe either model.</p>
+<p>The common review cost here is 125 currency units. The local energy component is 0.32; the API usage component is 0.90. Those figures say nothing about your hardware or provider. They show why a token-only comparison leaves out work the team still performs.</p>
+<p>Taxes, network charges, storage, idle energy, installation, and migration are omitted from this toy calculation. Add any that apply. Do not interpret omitted costs as free services.</p>
+<h2 id="now-change-one-assumption">Now change one assumption</h2>
+<p>Suppose, only for this example, the API path takes ten additional seconds of review per job. That adds approximately 83.33 units to its monthly total and changes the comparison. Reverse the review-time difference and the comparison moves the other way.</p>
+<p>Do not presume the local or hosted option needs more correction. Measure both. Track latency separately from reviewer time; waiting while you work on something else is different from being blocked at the keyboard.</p>
+<p>For an existing local machine, compare idle power with power during the task using an appropriate measurement method. State whether your figure is incremental or total system power, and how long you measured. Hardware age and depreciation policy are accounting choices for your worksheet, not facts to infer from a product listing.</p>
+<h2 id="choose-together-then-leave-room-to-change">Choose together, then leave room to change</h2>
+<p>Start with a small budget and a fixed test set. Put the endpoint and model choice behind configuration. Keep your prompts and evaluation records portable. Revisit the calculation when the workload changes, rather than choosing a permanent allegiance to a hosting model.</p>
+<p>Cost is one part of the decision. Local control, the right to adapt the tools, data boundaries, and the ability to share a repeatable setup matter too. Check model licenses rather than treating “open weights” as shorthand for unlimited rights. Make those tradeoffs visible to the team instead of hiding them inside one impressive number.</p>
+<h3 id="the-therapists-review-the-budget">The therapists review the budget</h3>
+<p><em>New exchange for this guide.</em></p>
+<p><strong>Therapist 1:</strong> We saved four hours with AI.</p>
+<p><strong>Therapist 2:</strong> Including review?</p>
+<p><strong>Therapist 1:</strong> That’s in a different spreadsheet.</p>
+<p>Bring the spreadsheets together. Then ask the people doing the work whether the estimate describes their day.</p></div><section class="video-version" id="video"><p class="eyebrow">Video version / Planned</p><h2>A walkthrough belongs here.</h2><p>No episode has been recorded or published for this draft. Planned for the Buildly and Open Build YouTube channels, with the written guide kept alongside it.</p><details><summary>Proposed video outline</summary><ol><li>Build the cost worksheet from a fictional workload; label every assumption.</li><li>Show how review time changes the result more than token-price discussion suggests.</li><li>Replace assumptions with measurements from the same task on two configurations.</li></ol></details><p class="small-note">Transcript and captions: pending recording. No player or third-party embed loads here.</p></section><aside class="author-bio"><p class="eyebrow">About the author</p><h2>Gregory Lind</h2><p>Gregory Lind leads Radical Therapy for Developers, connecting transparent team practices with local automation and practical assistance. This draft is prepared for his editorial review.</p><p>Disclosure: Gregory Lind is involved in Buildly, CollabHub Forge, and ProductLabs.app.</p></aside><a class="text-link" href="../../survival-kit/">Explore the rest of the Survival Kit</a></div></div></article></main><footer class="footer"><div class="wrap footer-inner"><div><a href="../../" aria-label="Radical Therapy for Developers — home"><img src="../../assets/logo.svg" width="440" height="84" alt="Radical Therapy for Developers" loading="lazy"></a><p class="small-note">Local tools. Defined tasks. Human judgment.</p></div><div><nav class="footer-links" aria-label="Related sites"><a href="https://collab.buildly.io/">CollabHub</a><a href="https://firstcityfoundry.com/">Stone &amp; Spark</a><a href="https://www.open.build/">Open Build</a><a href="https://www.buildly.io/">Buildly</a></nav><p class="small-note">Local preview · No analytics or email collection.<br>© 2026 Radical Therapy for Developers.</p></div></div></footer></body></html>

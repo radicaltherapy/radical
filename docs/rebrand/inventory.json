@@ -1,0 +1,1922 @@
+{
+  "articles.html": {
+    "headings": [
+      "Cloud Native AI & Agile Development Articles | Vibe Coding Resources",
+      "AI Development Articles",
+      "The Future of AI-Enhanced Development Teams",
+      "AI Code Review Best Practices",
+      "Building Transparent AI Teams",
+      "Measuring AI Development Impact",
+      "CI/CD with AI Integration",
+      "Stay Updated",
+      "Radical Therapy Dev"
+    ],
+    "ids": [],
+    "links": [
+      "index.html",
+      "index.html",
+      "index.html#about",
+      "index.html#features",
+      "index.html#partners",
+      "presentation.html",
+      "book.html",
+      "index.html",
+      "https://www.buildly.io/news",
+      "https://labs.buildly.io",
+      "https://www.buildly.io/news",
+      "https://www.buildly.io/foundry",
+      "https://labs.buildly.io",
+      "https://radicaltherapy.substack.com",
+      "index.html",
+      "book.html",
+      "articles.html",
+      "presentation.html",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.open.build",
+      "https://radicaltherapy.substack.com",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.twitter.com/radtherapydev",
+      "https://www.linkedin.com/company/openbuild"
+    ],
+    "assets": [
+      {
+        "rel": "canonical",
+        "href": "https://radicaltherapy.github.io/radical/articles.html"
+      },
+      {
+        "href": "assets/img/favicon.png",
+        "rel": "icon"
+      },
+      {
+        "href": "assets/img/apple-touch-icon.png",
+        "rel": "apple-touch-icon"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "src": "https://cdn.tailwindcss.com"
+      },
+      {
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "data-forgeweb-analytics": null
+      }
+    ],
+    "forms": []
+  },
+  "articles_backup.html": {
+    "headings": [
+      "Radical Therapy for Teams",
+      "Developer Articles",
+      "Latest Developer Articles",
+      "Radical Therapy Dev"
+    ],
+    "ids": [
+      "navbar",
+      "main",
+      "articles-list",
+      "paginated-list-container",
+      "footer",
+      "preloader"
+    ],
+    "links": [
+      "index.html",
+      "index.html#hero",
+      "index.html#about",
+      "index.html#services",
+      "index.html#partners",
+      "index.html#pricing",
+      "articles.html",
+      "https://radicaltherapy.substack.com",
+      "book.html",
+      "index.html#about",
+      "index.html",
+      "index.html",
+      "branch.html",
+      "articles.html",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "https://bootstrapmade.com/",
+      "https://www.twitter.com/radtherapydev",
+      "https://www.linkedin.com/company/openbuild",
+      "#"
+    ],
+    "assets": [
+      {
+        "href": "assets/img/favicon.png",
+        "rel": "icon"
+      },
+      {
+        "href": "assets/img/apple-touch-icon.png",
+        "rel": "apple-touch-icon"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Roboto:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/vendor/aos/aos.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "https://cdn.jsdelivr.net/npm/tailwindcss@3.3.3/dist/tailwind.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/vendor/bootstrap-icons/bootstrap-icons.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/vendor/boxicons/css/boxicons.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/vendor/glightbox/css/glightbox.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/vendor/swiper/swiper-bundle.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/css/style.css",
+        "rel": "stylesheet"
+      },
+      {
+        "data-forgeweb-analytics": null
+      },
+      {},
+      {
+        "src": "assets/vendor/purecounter/purecounter_vanilla.js"
+      },
+      {
+        "src": "assets/vendor/aos/aos.js"
+      },
+      {
+        "src": "assets/vendor/bootstrap/js/bootstrap.bundle.min.js"
+      },
+      {
+        "src": "assets/vendor/glightbox/js/glightbox.min.js"
+      },
+      {
+        "src": "assets/vendor/isotope-layout/isotope.pkgd.min.js"
+      },
+      {
+        "src": "assets/vendor/swiper/swiper-bundle.min.js"
+      },
+      {
+        "src": "assets/vendor/php-email-form/validate.js"
+      },
+      {
+        "src": "assets/js/main.js"
+      },
+      {
+        "src": "assets/js/jokes.js"
+      }
+    ],
+    "forms": []
+  },
+  "articles_new.html": {
+    "headings": [
+      "AI Development Articles - Radical Therapy for Teams",
+      "AI Development Articles",
+      "The Future of AI-Enhanced Development Teams",
+      "AI Code Review Best Practices",
+      "Building Transparent AI Teams",
+      "Measuring AI Development Impact",
+      "CI/CD with AI Integration",
+      "Stay Updated",
+      "Radical Therapy Dev"
+    ],
+    "ids": [],
+    "links": [
+      "index.html",
+      "index.html",
+      "index.html#about",
+      "index.html#features",
+      "index.html#partners",
+      "presentation.html",
+      "book.html",
+      "index.html",
+      "https://www.buildly.io/news",
+      "https://labs.buildly.io",
+      "https://www.buildly.io/news",
+      "https://www.buildly.io/foundry",
+      "https://labs.buildly.io",
+      "https://radicaltherapy.substack.com",
+      "index.html",
+      "book.html",
+      "articles.html",
+      "presentation.html",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.open.build",
+      "https://radicaltherapy.substack.com",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.twitter.com/radtherapydev",
+      "https://www.linkedin.com/company/openbuild"
+    ],
+    "assets": [
+      {
+        "href": "assets/img/favicon.png",
+        "rel": "icon"
+      },
+      {
+        "href": "assets/img/apple-touch-icon.png",
+        "rel": "apple-touch-icon"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "https://cdn.jsdelivr.net/npm/tailwindcss@3.3.3/dist/tailwind.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "data-forgeweb-analytics": null
+      }
+    ],
+    "forms": []
+  },
+  "assessment.html": {
+    "headings": [
+      "AI Readiness Self-Assessment - Radical Therapy",
+      "AI Readiness Self-Assessment",
+      "How Ready Is Your Team for RAD Process?",
+      "1. Does your team use AI coding tools (Copilot, Claude, ChatGPT) regularly?",
+      "2. Does your current process (Agile/Scrum) account for AI-accelerated development?",
+      "3. How much coordination overhead does your team have (standups, sprint planning, status updates)?",
+      "4. Could AI automate most of your coordination work?",
+      "5. Do you measure your team's success by velocity metrics or actual outcomes?",
+      "6. How often do your sprint commitments get disrupted?",
+      "7. Does your team struggle to maintain flow state?",
+      "8. Would your team benefit from AI-assisted planning and coordination?",
+      "9. Is your current PM/project management tool AI-native or legacy with AI bolted on?",
+      "10. Are you ready to move beyond Agile to an AI-powered methodology?",
+      "Your AI Readiness Score"
+    ],
+    "ids": [
+      "assessment-form",
+      "q1a",
+      "q1b",
+      "q1c",
+      "q2a",
+      "q2b",
+      "q2c",
+      "q3a",
+      "q3b",
+      "q3c",
+      "q4a",
+      "q4b",
+      "q4c",
+      "q5a",
+      "q5b",
+      "q5c",
+      "q6a",
+      "q6b",
+      "q6c",
+      "q7a",
+      "q7b",
+      "q7c",
+      "q8a",
+      "q8b",
+      "q8c",
+      "q9a",
+      "q9b",
+      "q9c",
+      "q10a",
+      "q10b",
+      "q10c",
+      "results",
+      "score-display",
+      "score-interpretation",
+      "recommendations"
+    ],
+    "links": [
+      "index.html",
+      "index.html",
+      "https://www.buildly.io/rad-process",
+      "https://labs.buildly.io"
+    ],
+    "assets": [
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": null
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "src": "https://cdn.tailwindcss.com"
+      },
+      {
+        "data-forgeweb-analytics": null
+      },
+      {}
+    ],
+    "forms": [
+      {
+        "id": "assessment-form",
+        "class": "space-y-8"
+      }
+    ]
+  },
+  "book.html": {
+    "headings": [
+      "Cloud Native AI Development Book | Agile Project Management Guide | Vibe Coding",
+      "Get the Book",
+      "Radical Therapy for AI-Enhanced Teams",
+      "What You'll Learn",
+      "Book Preview",
+      "About the Author",
+      "Ready to Transform Your Team?",
+      "Radical Therapy Dev"
+    ],
+    "ids": [
+      "preview"
+    ],
+    "links": [
+      "index.html",
+      "index.html",
+      "index.html#about",
+      "index.html#features",
+      "index.html#partners",
+      "articles.html",
+      "presentation.html",
+      "index.html",
+      "https://link.springer.com/book/10.1007/979-8-8688-0187-7",
+      "#preview",
+      "https://link.springer.com/book/10.1007/979-8-8688-0187-7",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.linkedin.com/company/openbuild",
+      "https://www.twitter.com/radtherapydev",
+      "https://link.springer.com/book/10.1007/979-8-8688-0187-7",
+      "index.html#partners",
+      "index.html",
+      "book.html",
+      "articles.html",
+      "presentation.html",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.open.build",
+      "https://radicaltherapy.substack.com",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.twitter.com/radtherapydev",
+      "https://www.linkedin.com/company/openbuild"
+    ],
+    "assets": [
+      {
+        "rel": "canonical",
+        "href": "https://radicaltherapy.github.io/radical/book.html"
+      },
+      {
+        "href": "assets/img/favicon.png",
+        "rel": "icon"
+      },
+      {
+        "href": "assets/img/apple-touch-icon.png",
+        "rel": "apple-touch-icon"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "src": "https://cdn.tailwindcss.com"
+      },
+      {
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "data-forgeweb-analytics": null
+      },
+      {}
+    ],
+    "forms": []
+  },
+  "book_backup.html": {
+    "headings": [
+      "Radical Therapy for Teams",
+      "Book Preview",
+      "Radical Therapy for Teams - Book Release",
+      "Book Summary",
+      "Radical Therapy Dev"
+    ],
+    "ids": [
+      "navbar",
+      "main",
+      "about",
+      "paginated-list-container",
+      "footer",
+      "preloader"
+    ],
+    "links": [
+      "index.html",
+      "index.html#hero",
+      "index.html#about",
+      "index.html#partners",
+      "index.html#presentations",
+      "https://radicaltherapy.substack.com",
+      "book.html",
+      "index.html#about",
+      "index.html",
+      "https://link.springer.com/book/10.1007/979-8-8688-0187-7?sap-outbound-id=FD26A1CAC6696FE9E6BB113CDA43EC0AE92D3215",
+      "https://link.springer.com/book/10.1007/979-8-8688-0187-7?sap-outbound-id=FD26A1CAC6696FE9E6BB113CDA43EC0AE92D3215",
+      "https://link.springer.com/book/10.1007/979-8-8688-0187-7?sap-outbound-id=FD26A1CAC6696FE9E6BB113CDA43EC0AE92D3215",
+      "index.html",
+      "branch.html",
+      "articles.html",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "https://bootstrapmade.com/",
+      "https://www.twitter.com/radtherapydev",
+      "https://www.linkedin.com/company/openbuild",
+      "#"
+    ],
+    "assets": [
+      {
+        "href": "assets/img/favicon.png",
+        "rel": "icon"
+      },
+      {
+        "href": "assets/img/apple-touch-icon.png",
+        "rel": "apple-touch-icon"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Roboto:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/vendor/aos/aos.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "https://cdn.jsdelivr.net/npm/tailwindcss@3.3.3/dist/tailwind.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/vendor/bootstrap-icons/bootstrap-icons.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/vendor/boxicons/css/boxicons.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/vendor/glightbox/css/glightbox.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/vendor/swiper/swiper-bundle.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/css/style.css",
+        "rel": "stylesheet"
+      },
+      {
+        "data-forgeweb-analytics": null
+      },
+      {
+        "charset": "utf-8",
+        "type": "text/javascript",
+        "src": "//js.hsforms.net/forms/embed/v2.js"
+      },
+      {},
+      {
+        "src": "assets/vendor/purecounter/purecounter_vanilla.js"
+      },
+      {
+        "src": "assets/vendor/aos/aos.js"
+      },
+      {
+        "src": "assets/vendor/bootstrap/js/bootstrap.bundle.min.js"
+      },
+      {
+        "src": "assets/vendor/glightbox/js/glightbox.min.js"
+      },
+      {
+        "src": "assets/vendor/isotope-layout/isotope.pkgd.min.js"
+      },
+      {
+        "src": "assets/vendor/swiper/swiper-bundle.min.js"
+      },
+      {
+        "src": "assets/vendor/php-email-form/validate.js"
+      },
+      {
+        "src": "assets/js/main.js"
+      },
+      {
+        "src": "assets/js/jokes.js"
+      }
+    ],
+    "forms": []
+  },
+  "book_new.html": {
+    "headings": [
+      "Radical Therapy Book - AI-Enhanced Development Teams",
+      "Get the Book",
+      "Radical Therapy for AI-Enhanced Teams",
+      "What You'll Learn",
+      "Book Preview",
+      "About the Author",
+      "Ready to Transform Your Team?",
+      "Radical Therapy Dev"
+    ],
+    "ids": [
+      "preview"
+    ],
+    "links": [
+      "index.html",
+      "index.html",
+      "index.html#about",
+      "index.html#features",
+      "index.html#partners",
+      "articles.html",
+      "presentation.html",
+      "index.html",
+      "https://link.springer.com/book/10.1007/979-8-8688-0187-7",
+      "#preview",
+      "https://link.springer.com/book/10.1007/979-8-8688-0187-7",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.linkedin.com/company/openbuild",
+      "https://www.twitter.com/radtherapydev",
+      "https://link.springer.com/book/10.1007/979-8-8688-0187-7",
+      "index.html#partners",
+      "index.html",
+      "book.html",
+      "articles.html",
+      "presentation.html",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.open.build",
+      "https://radicaltherapy.substack.com",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.twitter.com/radtherapydev",
+      "https://www.linkedin.com/company/openbuild"
+    ],
+    "assets": [
+      {
+        "href": "assets/img/favicon.png",
+        "rel": "icon"
+      },
+      {
+        "href": "assets/img/apple-touch-icon.png",
+        "rel": "apple-touch-icon"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "https://cdn.jsdelivr.net/npm/tailwindcss@3.3.3/dist/tailwind.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "data-forgeweb-analytics": null
+      },
+      {}
+    ],
+    "forms": []
+  },
+  "branch.html": {
+    "headings": [
+      "Cloud Native Development Practices | Agile Workflows | Vibe Coding Methodologies",
+      "Development Practices",
+      "AI-Enhanced Development Workflows",
+      "Core Development Practices",
+      "AI-Enhanced Development Workflow",
+      "Recommended Tools & Platforms",
+      "Ready to Implement These Practices?",
+      "Radical Therapy Dev"
+    ],
+    "ids": [
+      "practices"
+    ],
+    "links": [
+      "index.html",
+      "index.html",
+      "index.html#about",
+      "index.html#features",
+      "index.html#partners",
+      "articles.html",
+      "presentation.html",
+      "book.html",
+      "index.html",
+      "#practices",
+      "https://labs.buildly.io",
+      "https://www.buildly.io",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.open.build",
+      "https://www.open.build",
+      "book.html",
+      "index.html#partners",
+      "index.html",
+      "book.html",
+      "articles.html",
+      "presentation.html",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.open.build",
+      "https://radicaltherapy.substack.com",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.twitter.com/radtherapydev",
+      "https://www.linkedin.com/company/openbuild"
+    ],
+    "assets": [
+      {
+        "rel": "canonical",
+        "href": "https://radicaltherapy.github.io/radical/branch.html"
+      },
+      {
+        "href": "assets/img/favicon.png",
+        "rel": "icon"
+      },
+      {
+        "href": "assets/img/apple-touch-icon.png",
+        "rel": "apple-touch-icon"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "src": "https://cdn.tailwindcss.com"
+      },
+      {
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "data-forgeweb-analytics": null
+      },
+      {}
+    ],
+    "forms": []
+  },
+  "branch_backup.html": {
+    "headings": [
+      "Radical Therapy for Teams",
+      "Effective Development Practices",
+      "Semantic Versioning",
+      "Branch Management",
+      "Pull Requests",
+      "Typical Release Process",
+      "Radical Therapy Dev"
+    ],
+    "ids": [
+      "navbar",
+      "main",
+      "development-practices",
+      "semantic-versioning",
+      "branch-management",
+      "pull-requests",
+      "release-process",
+      "footer",
+      "preloader"
+    ],
+    "links": [
+      "index.html",
+      "#hero",
+      "#about",
+      "#services",
+      "index.html#partners",
+      "#pricing",
+      "https://radicaltherapy.substack.com",
+      "book.html",
+      "#about",
+      "#semantic-versioning",
+      "#branch-management",
+      "#pull-requests",
+      "#best-practices",
+      "index.html",
+      "branch.html",
+      "articles.html",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "https://bootstrapmade.com/",
+      "https://www.twitter.com/radtherapydev",
+      "https://www.linkedin.com/company/openbuild",
+      "#"
+    ],
+    "assets": [
+      {
+        "href": "assets/img/favicon.png",
+        "rel": "icon"
+      },
+      {
+        "href": "assets/img/apple-touch-icon.png",
+        "rel": "apple-touch-icon"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Roboto:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/vendor/aos/aos.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "https://cdn.jsdelivr.net/npm/tailwindcss@3.3.3/dist/tailwind.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/vendor/bootstrap-icons/bootstrap-icons.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/vendor/boxicons/css/boxicons.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/vendor/glightbox/css/glightbox.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/vendor/swiper/swiper-bundle.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/css/style.css",
+        "rel": "stylesheet"
+      },
+      {
+        "data-forgeweb-analytics": null
+      },
+      {
+        "src": "assets/vendor/purecounter/purecounter_vanilla.js"
+      },
+      {
+        "src": "assets/vendor/aos/aos.js"
+      },
+      {
+        "src": "assets/vendor/bootstrap/js/bootstrap.bundle.min.js"
+      },
+      {
+        "src": "assets/vendor/glightbox/js/glightbox.min.js"
+      },
+      {
+        "src": "assets/vendor/isotope-layout/isotope.pkgd.min.js"
+      },
+      {
+        "src": "assets/vendor/swiper/swiper-bundle.min.js"
+      },
+      {
+        "src": "assets/vendor/php-email-form/validate.js"
+      },
+      {
+        "src": "assets/js/main.js"
+      },
+      {
+        "src": "assets/js/jokes.js"
+      }
+    ],
+    "forms": []
+  },
+  "branch_new.html": {
+    "headings": [
+      "AI Development Practices - Radical Therapy for Teams",
+      "Development Practices",
+      "AI-Enhanced Development Workflows",
+      "Core Development Practices",
+      "AI-Enhanced Development Workflow",
+      "Recommended Tools & Platforms",
+      "Ready to Implement These Practices?",
+      "Radical Therapy Dev"
+    ],
+    "ids": [
+      "practices"
+    ],
+    "links": [
+      "index.html",
+      "index.html",
+      "index.html#about",
+      "index.html#features",
+      "index.html#partners",
+      "articles.html",
+      "presentation.html",
+      "book.html",
+      "index.html",
+      "#practices",
+      "https://labs.buildly.io",
+      "https://www.buildly.io",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.open.build",
+      "https://www.open.build",
+      "book.html",
+      "index.html#partners",
+      "index.html",
+      "book.html",
+      "articles.html",
+      "presentation.html",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.open.build",
+      "https://radicaltherapy.substack.com",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.twitter.com/radtherapydev",
+      "https://www.linkedin.com/company/openbuild"
+    ],
+    "assets": [
+      {
+        "href": "assets/img/favicon.png",
+        "rel": "icon"
+      },
+      {
+        "href": "assets/img/apple-touch-icon.png",
+        "rel": "apple-touch-icon"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "https://cdn.jsdelivr.net/npm/tailwindcss@3.3.3/dist/tailwind.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "data-forgeweb-analytics": null
+      },
+      {}
+    ],
+    "forms": []
+  },
+  "buildly-intro.html": {
+    "headings": [
+      "Buildly Labs + RAD Process - See It In Action",
+      "See RAD Process in Action",
+      "What Is Buildly Labs?",
+      "What You'll See in Buildly Labs",
+      "\ud83e\udd16 RAD Process in Action",
+      "\u26a1 Automated Coordination",
+      "\ud83d\udd0d Radical Transparency",
+      "\ud83d\udc65 Human-in-the-Loop Decision Making",
+      "Why Buildly Labs?",
+      "Who Uses Buildly Labs?",
+      "Founders & CTOs",
+      "Product Leaders",
+      "Engineering Teams",
+      "Distributed Teams",
+      "Ready to Try RAD Process?",
+      "Continue Your Journey",
+      "\ud83d\udccb Learn RAD Process",
+      "\ud83d\udcd6 Read the Primer",
+      "\ud83e\udd16 Ask the GPT",
+      "\ud83d\udcca Assess Your Readiness",
+      "About Buildly Labs"
+    ],
+    "ids": [],
+    "links": [
+      "index.html",
+      "https://labs.buildly.io",
+      "https://www.buildly.io/rad-process",
+      "rad-process-guide.html",
+      "primer.html",
+      "gpt-access.html",
+      "assessment.html",
+      "https://labs.buildly.io",
+      "https://www.buildly.io/rad-process",
+      "index.html",
+      "https://www.buildly.io/rad-process",
+      "https://labs.buildly.io"
+    ],
+    "assets": [
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": null
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "src": "https://cdn.tailwindcss.com"
+      },
+      {
+        "data-forgeweb-analytics": null
+      }
+    ],
+    "forms": []
+  },
+  "gpt-access.html": {
+    "headings": [
+      "Radical Therapy GPT Coach - Your AI Transition Coach",
+      "Radical Therapy GPT Coach",
+      "Your Interactive AI Coach",
+      "\u2705 It's designed to:",
+      "\u274c Not designed to:",
+      "Access the Radical Therapy GPT",
+      "5 High-Leverage Starter Prompts",
+      "The AI-Agile Mismatch",
+      "The Transition Plan",
+      "RAD Process vs. Agile",
+      "Buildly Labs Automation",
+      "Radical Transparency Implementation",
+      "How to Get the Most from the GPT",
+      "Be Specific",
+      "Iterate",
+      "Share Your Context",
+      "Test Ideas",
+      "Know the Limits",
+      "Example Conversations",
+      "Continue Your Journey",
+      "\ud83d\udcd6 Read the Full Primer",
+      "\ud83d\udccb Learn RAD Process",
+      "\u26a1 Explore Buildly Labs",
+      "\ud83d\udcca Assess Your Readiness"
+    ],
+    "ids": [
+      "copy-notification"
+    ],
+    "links": [
+      "index.html",
+      "https://chatgpt.com/g/g-6759cd48f75481918be465ac5f2ca922-buildly-s-radical-therapy-for-software-teams",
+      "https://openai.com/chatgpt/pricing",
+      "primer.html",
+      "rad-process-guide.html",
+      "https://labs.buildly.io",
+      "assessment.html",
+      "https://www.buildly.io/rad-process",
+      "https://labs.buildly.io"
+    ],
+    "assets": [
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": null
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "src": "https://cdn.tailwindcss.com"
+      },
+      {
+        "data-forgeweb-analytics": null
+      },
+      {}
+    ],
+    "forms": []
+  },
+  "index.html": {
+    "headings": [
+      "Radical Therapy for Software Teams | Flow Over Frameworks",
+      "AI and automation didn't just change how we build software.They made Agile obsolete.",
+      "Powered by Buildly",
+      "Why Agile Can't Keep Up with AI-Powered Development",
+      "AI writes code faster than your sprint planning",
+      "Automation eliminates the coordination Agile was built to solve",
+      "Your process is now your bottleneck",
+      "Radical Therapy + RAD Process: Built for AI-Powered Teams",
+      "Radical Therapy: Three Core Principles",
+      "RAD Process: The AI-Native Methodology",
+      "From Principles to Practice: Buildly Labs + RAD Process",
+      "Implements RAD Process automatically",
+      "Automates coordination that Agile ceremonies used to handle",
+      "Enables radical transparency by default",
+      "Amplifies human judgment, doesn't replace it",
+      "Who Radical Therapy Is For",
+      "Founders",
+      "Product Leaders",
+      "Engineering Teams",
+      "Distributed / Remote Orgs",
+      "Your RAD Process Coach,On Demand",
+      "It's trained on:",
+      "Use it to:",
+      "It won't:",
+      "Credibility, Not Hype",
+      "Published by Apress / Springer Nature",
+      "Built in the real world",
+      "Delivered via speaking, coaching, and tooling",
+      "Start with the Radical Therapy Starter Kit",
+      "What's Inside:",
+      "What happens next?",
+      "Radical Therapy"
+    ],
+    "ids": [
+      "problem",
+      "what-is-rt",
+      "buildly",
+      "gpt",
+      "starter-kit"
+    ],
+    "links": [
+      "index.html",
+      "#problem",
+      "#what-is-rt",
+      "#buildly",
+      "#gpt",
+      "starter-kit.html",
+      "starter-kit.html",
+      "https://www.buildly.io/rad-process",
+      "https://link.springer.com/book/10.1007/979-8-8688-0187-7",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.buildly.io/rad-process",
+      "https://www.buildly.io/rad-process",
+      "https://labs.buildly.io",
+      "https://chat.openai.com/g/g-YOUR-GPT-ID",
+      "starter-kit.html",
+      "https://www.buildly.io/rad-process",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://link.springer.com/book/10.1007/979-8-8688-0187-7"
+    ],
+    "assets": [
+      {
+        "rel": "canonical",
+        "href": "https://www.radicaltherapy.dev"
+      },
+      {
+        "href": "assets/img/favicon.png",
+        "rel": "icon"
+      },
+      {
+        "href": "assets/img/apple-touch-icon.png",
+        "rel": "apple-touch-icon"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "src": "https://cdn.tailwindcss.com"
+      },
+      {
+        "data-forgeweb-analytics": null
+      }
+    ],
+    "forms": []
+  },
+  "index_backup.html": {
+    "headings": [
+      "Radical Therapy for Teams",
+      "Radical Transparency for Software Teams",
+      "Inspired by Modern Teams",
+      "AI-Enhanced Radical Transparency",
+      "Benefits for AI-Powered Teams",
+      "AI-Powered Development Practices",
+      "Our Partners & Ecosystem",
+      "Radical Therapy Dev",
+      "Andy Kaufman (again)",
+      "Presentations",
+      "Standups",
+      "Radical Therapy Dev",
+      "Radical Therapy Dev"
+    ],
+    "ids": [
+      "main",
+      "about",
+      "features",
+      "partners",
+      "presentations",
+      "stanup",
+      "joke1",
+      "joke2",
+      "joke3",
+      "footer"
+    ],
+    "links": [
+      "index.html",
+      "#about",
+      "#features",
+      "#partners",
+      "#presentations",
+      "/presentation.html",
+      "#standup",
+      "#about",
+      "https://link.springer.com/book/10.1007/979-8-8688-0187-7?sap-outbound-id=FD26A1CAC6696FE9E6BB113CDA43EC0AE92D3215",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "#features",
+      "https://www.buildly.io",
+      "https://www.buildly.io/foundry",
+      "https://labs.buildly.io",
+      "https://www.open.build",
+      "index.html",
+      "branch.html",
+      "articles.html",
+      "presentation.html",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.twitter.com/radtherapydev",
+      "https://www.linkedin.com/company/openbuild",
+      "Introduction to Radical Transparency for Software Teams - 20 Minute.pdf",
+      "https://www.youtube.com/watch?v=hrfZARayrDU",
+      "index.html",
+      "branch.html",
+      "articles.html",
+      "index.html",
+      "branch.html",
+      "articles.html",
+      "https://www.twitter.com/radtherapydev",
+      "https://www.linkedin.com/company/openbuild",
+      "https://www.buildly.io",
+      "https://labs.buildly.io"
+    ],
+    "assets": [
+      {
+        "href": "assets/img/favicon.png",
+        "rel": "icon"
+      },
+      {
+        "href": "assets/img/apple-touch-icon.png",
+        "rel": "apple-touch-icon"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Roboto:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "https://cdn.jsdelivr.net/npm/tailwindcss@3.3.3/dist/tailwind.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css",
+        "rel": "stylesheet"
+      }
+    ],
+    "forms": []
+  },
+  "index_backup_20251215.html": {
+    "headings": [
+      "Cloud Native AI Development | Agile Project Management | Vibe Coding - Radical Therapy",
+      "Cloud Native AI Development meets Post-Agile Remote Team Management",
+      "Cloud Native AI & Agile Excellence",
+      "Cloud Native AI with Agile Excellence",
+      "Microservices & Container Orchestration",
+      "AI-Enhanced Agile Project Management",
+      "Vibe Coding & AI Pair Programming",
+      "Cloud Native AI & Agile Development Practices",
+      "Cloud Native Architecture",
+      "Agile Project Management",
+      "Vibe Coding & AI Pairing",
+      "DevOps Automation",
+      "Cloud Native AI Development Ecosystem",
+      "Buildly",
+      "Labs.Buildly",
+      "Open Source Mentoring",
+      "Radical Therapy Dev"
+    ],
+    "ids": [
+      "about",
+      "features",
+      "partners"
+    ],
+    "links": [
+      "index.html",
+      "#about",
+      "#features",
+      "#partners",
+      "presentation.html",
+      "book.html",
+      "#about",
+      "https://www.buildly.io",
+      "https://link.springer.com/book/10.1007/979-8-8688-0187-7",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "#features",
+      "https://www.buildly.io",
+      "https://www.buildly.io/foundry",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.open.build",
+      "https://www.open.build",
+      "index.html",
+      "book.html",
+      "articles.html",
+      "presentation.html",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.twitter.com/radtherapydev",
+      "https://www.linkedin.com/company/openbuild"
+    ],
+    "assets": [
+      {
+        "rel": "canonical",
+        "href": "https://radicaltherapy.github.io/radical/"
+      },
+      {
+        "href": "assets/img/favicon.png",
+        "rel": "icon"
+      },
+      {
+        "href": "assets/img/apple-touch-icon.png",
+        "rel": "apple-touch-icon"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "src": "https://cdn.tailwindcss.com"
+      },
+      {
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "type": "application/ld+json"
+      },
+      {
+        "type": "application/ld+json"
+      },
+      {
+        "data-forgeweb-analytics": null
+      },
+      {}
+    ],
+    "forms": []
+  },
+  "index_clean.html": {
+    "headings": [
+      "Radical Therapy for Teams - AI-Enhanced Development",
+      "Radical Transparency meets AI Development",
+      "Inspired by Leading AI Platforms",
+      "AI-Enhanced Radical Transparency",
+      "AI-Human Collaboration",
+      "Transparent AI Processes",
+      "Accelerated Development",
+      "AI-Powered Development Practices",
+      "AI Code Reviews",
+      "Continuous AI Integration",
+      "Performance Analytics",
+      "Team Collaboration",
+      "Our AI Development Ecosystem",
+      "Buildly",
+      "Labs.Buildly",
+      "Open Source Mentoring",
+      "Radical Therapy Dev"
+    ],
+    "ids": [
+      "about",
+      "features",
+      "partners"
+    ],
+    "links": [
+      "index.html",
+      "#about",
+      "#features",
+      "#partners",
+      "presentation.html",
+      "book.html",
+      "#about",
+      "https://www.buildly.io",
+      "https://link.springer.com/book/10.1007/979-8-8688-0187-7",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "#features",
+      "https://www.buildly.io",
+      "https://www.buildly.io/foundry",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.open.build",
+      "https://www.open.build",
+      "index.html",
+      "book.html",
+      "articles.html",
+      "presentation.html",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.twitter.com/radtherapydev",
+      "https://www.linkedin.com/company/openbuild"
+    ],
+    "assets": [
+      {
+        "href": "assets/img/favicon.png",
+        "rel": "icon"
+      },
+      {
+        "href": "assets/img/apple-touch-icon.png",
+        "rel": "apple-touch-icon"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "https://cdn.jsdelivr.net/npm/tailwindcss@3.3.3/dist/tailwind.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "data-forgeweb-analytics": null
+      },
+      {}
+    ],
+    "forms": []
+  },
+  "index_new_funnel.html": {
+    "headings": [
+      "Radical Therapy for Software Teams | Flow Over Frameworks",
+      "AI and automation didn't just change how we build software.They made Agile obsolete.",
+      "Powered by Buildly",
+      "Why Agile Can't Keep Up with AI-Powered Development",
+      "AI writes code faster than your sprint planning",
+      "Automation eliminates the coordination Agile was built to solve",
+      "Your process is now your bottleneck",
+      "Radical Therapy + RAD Process: Built for AI-Powered Teams",
+      "Radical Therapy: Three Core Principles",
+      "RAD Process: The AI-Native Methodology",
+      "From Principles to Practice: Buildly Labs + RAD Process",
+      "Implements RAD Process automatically",
+      "Automates coordination that Agile ceremonies used to handle",
+      "Enables radical transparency by default",
+      "Amplifies human judgment, doesn't replace it",
+      "Who Radical Therapy Is For",
+      "Founders",
+      "Product Leaders",
+      "Engineering Teams",
+      "Distributed / Remote Orgs",
+      "Your RAD Process Coach,On Demand",
+      "It's trained on:",
+      "Use it to:",
+      "It won't:",
+      "Credibility, Not Hype",
+      "Published by Apress / Springer Nature",
+      "Built in the real world",
+      "Delivered via speaking, coaching, and tooling",
+      "Start with the Radical Therapy Starter Kit",
+      "What's Inside:",
+      "What happens next?",
+      "Radical Therapy"
+    ],
+    "ids": [
+      "problem",
+      "what-is-rt",
+      "buildly",
+      "gpt",
+      "starter-kit"
+    ],
+    "links": [
+      "index.html",
+      "#problem",
+      "#what-is-rt",
+      "#buildly",
+      "#gpt",
+      "starter-kit.html",
+      "starter-kit.html",
+      "https://www.buildly.io/rad-process",
+      "https://link.springer.com/book/10.1007/979-8-8688-0187-7",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.buildly.io/rad-process",
+      "https://www.buildly.io/rad-process",
+      "https://labs.buildly.io",
+      "https://chat.openai.com/g/g-YOUR-GPT-ID",
+      "starter-kit.html",
+      "https://www.buildly.io/rad-process",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://link.springer.com/book/10.1007/979-8-8688-0187-7"
+    ],
+    "assets": [
+      {
+        "rel": "canonical",
+        "href": "https://www.radicaltherapy.dev"
+      },
+      {
+        "href": "assets/img/favicon.png",
+        "rel": "icon"
+      },
+      {
+        "href": "assets/img/apple-touch-icon.png",
+        "rel": "apple-touch-icon"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "src": "https://cdn.tailwindcss.com"
+      },
+      {
+        "data-forgeweb-analytics": null
+      }
+    ],
+    "forms": []
+  },
+  "portfolio-details.html": {
+    "headings": [
+      "Cloud Native AI Portfolio | Agile Project Management Cases | Vibe Coding Examples",
+      "Project Information",
+      "This is an example of portfolio detail",
+      "Project information",
+      "This is an example of portfolio detail",
+      "Techie"
+    ],
+    "ids": [
+      "header",
+      "navbar",
+      "main",
+      "portfolio-details",
+      "footer",
+      "preloader"
+    ],
+    "links": [
+      "index.html",
+      "#hero",
+      "#about",
+      "#services",
+      "#portfolio",
+      "#team",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "https://bootstrapmade.com/",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#"
+    ],
+    "assets": [
+      {
+        "rel": "canonical",
+        "href": "https://radicaltherapy.github.io/radical/portfolio-details.html"
+      },
+      {
+        "href": "assets/img/favicon.png",
+        "rel": "icon"
+      },
+      {
+        "href": "assets/img/apple-touch-icon.png",
+        "rel": "apple-touch-icon"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css?family=Open+Sans:300,300i,400,400i,600,600i,700,700i|Roboto:300,300i,400,400i,500,500i,600,600i,700,700i|Poppins:300,300i,400,400i,500,500i,600,600i,700,700i",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/vendor/aos/aos.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/vendor/bootstrap/css/bootstrap.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "src": "https://cdn.tailwindcss.com"
+      },
+      {
+        "href": "assets/vendor/bootstrap-icons/bootstrap-icons.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/vendor/boxicons/css/boxicons.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/vendor/glightbox/css/glightbox.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/vendor/swiper/swiper-bundle.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "assets/css/style.css",
+        "rel": "stylesheet"
+      },
+      {
+        "data-forgeweb-analytics": null
+      },
+      {
+        "src": "assets/vendor/purecounter/purecounter_vanilla.js"
+      },
+      {
+        "src": "assets/vendor/aos/aos.js"
+      },
+      {
+        "src": "assets/vendor/bootstrap/js/bootstrap.bundle.min.js"
+      },
+      {
+        "src": "assets/vendor/glightbox/js/glightbox.min.js"
+      },
+      {
+        "src": "assets/vendor/isotope-layout/isotope.pkgd.min.js"
+      },
+      {
+        "src": "assets/vendor/swiper/swiper-bundle.min.js"
+      },
+      {
+        "src": "assets/vendor/php-email-form/validate.js"
+      },
+      {
+        "src": "assets/js/main.js"
+      }
+    ],
+    "forms": [
+      {
+        "action": "",
+        "method": "post"
+      }
+    ]
+  },
+  "portfolio-details_new.html": {
+    "headings": [
+      "AI Portfolio Showcase - Radical Therapy for Teams",
+      "Portfolio Showcase",
+      "Buildly AI Platform Integration",
+      "Project Gallery",
+      "Challenge & Solution",
+      "Technologies & Tools",
+      "Results & Impact",
+      "More Projects",
+      "Ready to Transform Your Team?",
+      "Radical Therapy Dev"
+    ],
+    "ids": [],
+    "links": [
+      "index.html",
+      "index.html",
+      "index.html#about",
+      "index.html#features",
+      "index.html#partners",
+      "articles.html",
+      "presentation.html",
+      "book.html",
+      "index.html",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.open.build",
+      "book.html",
+      "index.html#partners",
+      "index.html",
+      "book.html",
+      "articles.html",
+      "presentation.html",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.open.build",
+      "https://radicaltherapy.substack.com",
+      "https://www.buildly.io",
+      "https://labs.buildly.io",
+      "https://www.twitter.com/radtherapydev",
+      "https://www.linkedin.com/company/openbuild"
+    ],
+    "assets": [
+      {
+        "href": "assets/img/favicon.png",
+        "rel": "icon"
+      },
+      {
+        "href": "assets/img/apple-touch-icon.png",
+        "rel": "apple-touch-icon"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "https://cdn.jsdelivr.net/npm/tailwindcss@3.3.3/dist/tailwind.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "href": "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css",
+        "rel": "stylesheet"
+      },
+      {
+        "data-forgeweb-analytics": null
+      }
+    ],
+    "forms": []
+  },
+  "presentation.html": {
+    "headings": [
+      "Buildly \u00b7 Radical Therapy in the AI Age",
+      "Radical Transparency \u00d7 AI-Driven Development",
+      "From the book",
+      "Why now: AI has changed how we build",
+      "Principles that scale with AI",
+      "Transparency",
+      "Data-driven",
+      "Continuous feedback",
+      "Inclusivity & diversity",
+      "A little Radical Humor",
+      "The Radical Process (AI\u2011ready)",
+      "Evolving Agile & requirements",
+      "Therapy break \ud83d\udecb\ufe0f",
+      "Buildly: the stack",
+      "Labs",
+      "Core",
+      "Foundry",
+      "Five key steps",
+      "Standup joke of the day",
+      "Team health & inclusion",
+      "Diversity",
+      "Morale",
+      "Stakeholder inclusion",
+      "Cloud\u2011native patterns (Core)",
+      "Next steps"
+    ],
+    "ids": [
+      "controls",
+      "prevBtn",
+      "nextBtn",
+      "counter",
+      "printBtn",
+      "pptBtn",
+      "helpBtn",
+      "deck",
+      "progress",
+      "progressBar"
+    ],
+    "links": [
+      "https://labs.buildly.io",
+      "https://www.buildly.io",
+      "https://www.radicaltherapy.dev/book"
+    ],
+    "assets": [
+      {
+        "src": "https://cdn.tailwindcss.com"
+      },
+      {},
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": null
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "data-forgeweb-analytics": null
+      },
+      {
+        "src": "https://cdnjs.cloudflare.com/ajax/libs/pptxgenjs/3.12.0/pptxgen.bundle.js",
+        "crossorigin": "anonymous"
+      },
+      {}
+    ],
+    "forms": []
+  },
+  "primer.html": {
+    "headings": [
+      "Radical Therapy Primer - Why AI Made Agile Obsolete",
+      "Radical Therapy Primer",
+      "Section 1: Why Frameworks Fail",
+      "Process Theater vs. Real Work",
+      "The Illusion of Predictability",
+      "Why Compliance Kills Creativity",
+      "Section 2: The Three Foundations of Radical Therapy",
+      "1. Flow Over Frameworks",
+      "2. Human-in-the-Loop",
+      "3. Radical Transparency",
+      "Section 3: Principles in Practice",
+      "How Radical Therapy Changes Planning",
+      "How It Transforms Standups and Retros",
+      "How It Changes Roadmaps",
+      "Section 4: Your Next Step",
+      "\ud83d\udccb Implement RAD Process Planning",
+      "\u26a1 Explore Buildly Labs",
+      "\ud83e\udd16 Ask the Radical Therapy GPT",
+      "\ud83d\udcca Assess Your Process",
+      "About Radical Therapy"
+    ],
+    "ids": [],
+    "links": [
+      "index.html",
+      "rad-process-guide.html",
+      "https://labs.buildly.io",
+      "gpt-access.html",
+      "assessment.html",
+      "index.html",
+      "https://www.buildly.io/rad-process",
+      "https://labs.buildly.io"
+    ],
+    "assets": [
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": null
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "src": "https://cdn.tailwindcss.com"
+      },
+      {
+        "data-forgeweb-analytics": null
+      }
+    ],
+    "forms": []
+  },
+  "rad-process-guide.html": {
+    "headings": [
+      "RAD Process Planning Guide - Replace Sprints with AI-Adaptive Delivery",
+      "RAD Process Planning Guide",
+      "What Is RAD Process Planning?",
+      "The 5-Step RAD Process Workflow",
+      "Define Outcomes, Not Features",
+      "Let AI Map Dependencies and Risks",
+      "Adaptive Prioritization",
+      "Maintain Flow, Not Sprint Cadence",
+      "AI-Generated Insights, Not Manual Retros",
+      "Why Buildly Labs?",
+      "\ud83e\udd16 AI-Automated Coordination",
+      "\ud83d\udcca Adaptive Planning",
+      "\ud83d\udd0d Radical Transparency",
+      "\ud83d\udc65 Human-in-the-Loop",
+      "Ready to Try RAD Process?",
+      "Quick Start: Implement RAD Process This Week",
+      "Your Next Step",
+      "\ud83e\udd16 Ask the Radical Therapy GPT",
+      "\ud83d\udcd6 Read the Full Primer",
+      "\ud83d\udcca Assess Your Readiness",
+      "About RAD Process"
+    ],
+    "ids": [],
+    "links": [
+      "index.html",
+      "https://labs.buildly.io",
+      "https://www.buildly.io/rad-process",
+      "gpt-access.html",
+      "primer.html",
+      "assessment.html",
+      "https://www.buildly.io/rad-process",
+      "index.html",
+      "https://www.buildly.io/rad-process",
+      "https://labs.buildly.io"
+    ],
+    "assets": [
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.googleapis.com"
+      },
+      {
+        "rel": "preconnect",
+        "href": "https://fonts.gstatic.com",
+        "crossorigin": null
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "src": "https://cdn.tailwindcss.com"
+      },
+      {
+        "data-forgeweb-analytics": null
+      }
+    ],
+    "forms": []
+  },
+  "starter-kit.html": {
+    "headings": [
+      "Get the Radical Therapy Starter Kit (Free) | RAD Process for AI-Powered Teams",
+      "Get the Radical Therapy Starter Kit",
+      "What's Inside the Starter Kit:",
+      "Get Instant Access (Free)",
+      "Radical Therapy StarterKit"
+    ],
+    "ids": [],
+    "links": [
+      "index.html",
+      "index.html",
+      "https://kit.com/features/forms?utm_campaign=poweredby&utm_content=form&utm_medium=referral&utm_source=dynamic",
+      "https://www.buildly.io/rad-process",
+      "https://labs.buildly.io",
+      "index.html"
+    ],
+    "assets": [
+      {
+        "rel": "canonical",
+        "href": "https://www.radicaltherapy.dev/starter-kit"
+      },
+      {
+        "href": "assets/img/favicon.png",
+        "rel": "icon"
+      },
+      {
+        "href": "https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap",
+        "rel": "stylesheet"
+      },
+      {
+        "src": "https://cdn.tailwindcss.com"
+      },
+      {
+        "data-forgeweb-analytics": null
+      },
+      {
+        "src": "https://f.convertkit.com/ckjs/ck.5.js"
+      }
+    ],
+    "forms": [
+      {
+        "action": "https://app.kit.com/forms/8876739/subscriptions",
+        "style": "background-color: rgb(255, 255, 255); border-radius: 8px;",
+        "class": "seva-form formkit-form",
+        "method": "post",
+        "data-sv-form": "8876739",
+        "data-uid": "1f0b26c54a",
+        "data-format": "modal",
+        "data-version": "5",
+        "data-options": "{\"settings\":{\"after_subscribe\":{\"action\":\"message\",\"success_message\":\"Success! Now check your email to confirm your subscription.\",\"redirect_url\":\"\"},\"analytics\":{\"google\":null,\"fathom\":null,\"facebook\":null,\"segment\":null,\"pinterest\":null,\"sparkloop\":null,\"googletagmanager\":null},\"modal\":{\"trigger\":\"timer\",\"scroll_percentage\":null,\"timer\":5,\"devices\":\"all\",\"show_once_every\":15},\"powered_by\":{\"show\":true,\"url\":\"https://kit.com/features/forms?utm_campaign=poweredby&utm_content=form&utm_medium=referral&utm_source=dynamic\"},\"recaptcha\":{\"enabled\":false},\"return_visitor\":{\"action\":\"show\",\"custom_content\":\"\"},\"slide_in\":{\"display_in\":\"bottom_right\",\"trigger\":\"timer\",\"scroll_percentage\":null,\"timer\":5,\"devices\":\"all\",\"show_once_every\":15},\"sticky_bar\":{\"display_in\":\"top\",\"trigger\":\"timer\",\"scroll_percentage\":null,\"timer\":5,\"devices\":\"all\",\"show_once_every\":15}},\"version\":\"5\"}",
+        "min-width": "400 500 600 700 800"
+      }
+    ]
+  }
+}

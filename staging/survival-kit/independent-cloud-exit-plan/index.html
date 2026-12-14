@@ -1,0 +1,74 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="strict-origin-when-cross-origin"><title>Independent cloud: choose a task host, keep an exit | Radical Therapy for Developers</title><meta name="description" content="Local staging review of Radical Therapy for Developers: local task-driven automation, practical guides and human-reviewed assistance."><link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="../../assets/site.css"><script src="../../assets/site.js" defer></script><link rel="alternate" type="application/rss+xml" title="Survival Kit — published posts" href="../../survival-kit/feed.xml"></head><body><a class="skip" href="#main">Skip to content</a><div class="review">UNPUBLISHED REVIEW · Local prompt identity<a href="../../review.html">Review notes</a></div><header><div class="header-inner wrap"><a class="logo" href="../../" aria-label="Radical Therapy for Developers — home"><img src="../../assets/logo.svg" width="440" height="84" alt="Radical Therapy for Developers"></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button><nav class="nav" id="main-nav" aria-label="Main navigation"><a href="../../">Home</a><a href="../../survival-kit/" aria-current="page">Survival Kit</a><a href="../../book.html">Book</a><a href="../../teams/">Teams</a><a href="../../#about">About</a><a href="../../#newsletter">Newsletter</a></nav></div></header><main id="main" tabindex="-1"><article class="article-wrap wrap"><header class="article-header"><a class="text-link" href="../../survival-kit/">Survival Kit</a><p class="eyebrow">Independent Cloud / How to Survive the AI Apocalypse</p><h1>Independent cloud: choose a task host, keep an exit</h1><p class="article-deck">When the task outgrows your machine, move what needs moving—and make sure the team knows how to bring it back.</p><p class="article-meta">By Gregory Lind · About 5 min read · Draft updated <time datetime="2026-12-11">2026-12-11</time></p><div class="tag-list" aria-label="Tags"><a href="../../survival-kit/tag/cloud/">cloud</a><a href="../../survival-kit/tag/portability/">portability</a><a href="../../survival-kit/tag/migration/">migration</a></div><aside class="draft-note"><strong>Editorial draft — not published.</strong> Prepared for Gregory Lind’s review. Technical examples are not claimed as tested unless an actual test date is recorded.</aside><div class="test-status"><p><strong>Last tested:</strong> Not yet tested. Environment pending verification.</p><p>Source review: 2026-12-10. Reading time is an estimate at 200 words/minute, including code.</p></div><div class="media-links"><a href="#video">Video version</a><a href="draft.md" download>Download Markdown</a></div></header><div class="article-layout"><aside class="article-toc"><p class="eyebrow">In this guide</p><div class="toc">
+<ul>
+<li><a href="#first-decide-what-needs-to-move">First decide what needs to move</a></li>
+<li><a href="#move-one-task-before-packing-the-whole-office">Move one task before packing the whole office</a></li>
+<li><a href="#inventory-the-dependencies-you-would-otherwise-forget">Inventory the dependencies you would otherwise forget</a></li>
+<li><a href="#rehearse-the-change">Rehearse the change</a></li>
+<li><a href="#tell-the-team-where-we-landed">Tell the team where we landed</a></li>
+</ul>
+</div>
+</aside><div><div class="prose"><p>Local first is a good starting point. It can also lead to a perfectly reasonable question: what happens when the team needs a shared service, more memory, or a machine that isn’t going to leave with someone’s laptop at five o’clock?</p>
+<p>We can rent the capacity we need. There is no prize for keeping a useful service under a desk until somebody unplugs it to charge their phone. The important part is keeping the task, the data, and the decisions understandable to the team.</p>
+<p>“Independent cloud” is used here as a working shortlist outside AWS, Azure, and Google Cloud—not a certification of ownership, privacy, ethics, or freedom from every corporate dependency. Smaller providers still need scrutiny.</p>
+<p><strong>Testing status:</strong> this is a proposed migration procedure. No provider deployment or cross-provider benchmark was performed for this draft. [CONFIRM WITH GREGORY LIND] Add the tested region, service, runtime, and restore results before publication.</p>
+<h2 id="first-decide-what-needs-to-move">First decide what needs to move</h2>
+<p>Start with the smallest missing piece. An ordinary task queue may need a modest server. Running model inference yourself is a different job from calling a hosted model. Keep open-source tools and appropriately licensed open-weight models in the picture where they fit; a move to rented hardware doesn’t have to mean handing over the whole workflow.</p>
+<div class="table-scroll" tabindex="0" role="region" aria-label="Comparison table"><table>
+<thead>
+<tr>
+<th>Provider</th>
+<th>Documented offering to inspect</th>
+<th>Why consider it for this task?</th>
+<th>What to establish before choosing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hetzner</td>
+<td>Cloud servers with shared or dedicated vCPU options</td>
+<td>An ordinary Linux worker or queue may be the only remote component you need</td>
+<td>Required memory, storage, network limits, region and measured task latency</td>
+</tr>
+<tr>
+<td>Scaleway</td>
+<td>Generative APIs</td>
+<td>A hosted inference endpoint may fit a bounded language task without operating a model server</td>
+<td>Exact available model, data handling, billing, limits and migration compatibility</td>
+</tr>
+<tr>
+<td>OVHcloud</td>
+<td>Public Cloud GPU instances</td>
+<td>A candidate when you need to operate a runtime with GPU capacity</td>
+<td>Available hardware/region, quota, total running cost and operational responsibility</td>
+</tr>
+</tbody>
+</table></div>
+<p>These are candidates to evaluate, not endorsements or a “best provider” ranking. The offering descriptions come from <a href="https://www.hetzner.com/cloud/">Hetzner Cloud</a>, <a href="https://www.scaleway.com/en/docs/generative-apis/">Scaleway's Generative APIs documentation</a>, and <a href="https://www.ovhcloud.com/en/public-cloud/gpu/">OVHcloud's GPU page</a>. Check their current details at selection time. No current prices or availability are asserted here.</p>
+<h2 id="move-one-task-before-packing-the-whole-office">Move one task before packing the whole office</h2>
+<p>Choose a read-only or draft-producing workload first. A service that suggests issue labels is a better rehearsal than one that can send customer messages. Define the input, output, accepted-result rule, timeout, and manual fallback. Remove provider-specific response details at your own adapter boundary.</p>
+<p>A tiny configuration record can make the distinction visible:</p>
+<pre tabindex="0" aria-label="Code example"><code class="language-text">TASK_ENDPOINT=&lt;new endpoint&gt;
+TASK_MODEL=&lt;model supported by that endpoint&gt;
+TASK_TIMEOUT_SECONDS=60
+TASK_MODE=draft
+# Obtain credentials from the runtime's secret mechanism, not this file.
+</code></pre>
+<p>This is a design sketch, not a promise that every service speaks the same language. Two services accepting similar JSON can still differ in request fields, authentication, output shape, and behavior. Write adapters and test them against the task you agreed on. Renaming an environment variable is a satisfying start, but it isn’t the entire migration.</p>
+<h2 id="inventory-the-dependencies-you-would-otherwise-forget">Inventory the dependencies you would otherwise forget</h2>
+<p>List the inference runtime, model files and licenses, data storage, queue, identity system, logs, scheduled jobs, secrets, and DNS. For each, write “move,” “keep,” or “replace,” with a named owner. If you cannot describe how to export and restore the data, stop calling the migration simple.</p>
+<p>If a hosted model such as Claude is the right tool for part of the work, make that a visible decision too. Agree on allowed inputs, review, cost, and fallback. The team should know which steps run locally and which leave its environment.</p>
+<p>For the first rehearsal, use synthetic or explicitly approved inputs. Do not copy production prompts and documents to a new provider just because the test endpoint is ready. Decide who can access logs, how long they persist, and how the worker handles an unavailable endpoint.</p>
+<h2 id="rehearse-the-change">Rehearse the change</h2>
+<ol>
+<li>Deploy the smallest worker you need. Keep the task definition and configuration in version control, with secrets excluded.</li>
+<li>Restore a copy of the required data into an isolated test environment. Verify the restore by using it, not by checking that a file exists.</li>
+<li>Replay the agreed evaluation set. Compare accepted results, corrections, latency, timeouts, and total cost using the same method as the local workflow.</li>
+<li>Exercise failure: wrong credentials, unavailable endpoint, invalid output, interrupted request. Confirm that it stops or falls back without silently publishing anything.</li>
+<li>Rehearse switching back to the old endpoint. Keep a rollback record and decide who can authorize the cutover.</li>
+</ol>
+<p>Only then route a small, approved portion of work to the new service. For jobs with side effects, design duplicate detection and idempotency before replaying them. A retry should not mean two invoices or two emails.</p>
+<h2 id="tell-the-team-where-we-landed">Tell the team where we landed</h2>
+<p>Do not cancel the previous service until acceptance checks pass and rollback is no longer needed. After cutover, revoke obsolete credentials, review retained data, and remove unused resources according to your retention requirements.</p>
+<p>Leave a short event log: what moved, why, who checked it, and how to switch back. In the book, course corrections are meant to be visible. A new endpoint is a course correction the next person on call deserves to know about.</p>
+<p>Budget time for setup, testing, and handoffs rather than estimating only the upload. Invite the people who will maintain the service to review the plan before the move. They may have a few useful questions, such as “Where is the backup?”</p>
+<p>A smaller provider’s logo doesn’t make a system open or independent. Keep the task definition, exports, and review records portable; check the licenses and document the parts you cannot inspect. Then the next move can be a team decision instead of an archaeological expedition through someone’s dashboard.</p></div><section class="video-version" id="video"><p class="eyebrow">Video version / Planned</p><h2>A walkthrough belongs here.</h2><p>No episode has been recorded or published for this draft. Planned for the Buildly and Open Build YouTube channels, with the written guide kept alongside it.</p><details><summary>Proposed video outline</summary><ol><li>Show the task boundary and identify what actually needs to leave the local machine.</li><li>Compare a VM, hosted inference and GPU capacity without ranking by promotional claims.</li><li>Demonstrate endpoint switching on synthetic inputs, then rehearse rollback.</li></ol></details><p class="small-note">Transcript and captions: pending recording. No player or third-party embed loads here.</p></section><aside class="author-bio"><p class="eyebrow">About the author</p><h2>Gregory Lind</h2><p>Gregory Lind leads Radical Therapy for Developers, connecting transparent team practices with local automation and practical assistance. This draft is prepared for his editorial review.</p><p>Disclosure: Gregory Lind is involved in Buildly, CollabHub Forge, and ProductLabs.app.</p></aside><a class="text-link" href="../../survival-kit/">Explore the rest of the Survival Kit</a></div></div></article></main><footer class="footer"><div class="wrap footer-inner"><div><a href="../../" aria-label="Radical Therapy for Developers — home"><img src="../../assets/logo.svg" width="440" height="84" alt="Radical Therapy for Developers" loading="lazy"></a><p class="small-note">Local tools. Defined tasks. Human judgment.</p></div><div><nav class="footer-links" aria-label="Related sites"><a href="https://collab.buildly.io/">CollabHub</a><a href="https://firstcityfoundry.com/">Stone &amp; Spark</a><a href="https://www.open.build/">Open Build</a><a href="https://www.buildly.io/">Buildly</a></nav><p class="small-note">Local preview · No analytics or email collection.<br>© 2026 Radical Therapy for Developers.</p></div></div></footer></body></html>

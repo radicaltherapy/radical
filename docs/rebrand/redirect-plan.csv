@@ -1,0 +1,46 @@
+old_path,proposed_destination,status,notes
+/articles.html,/survival-kit/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/articles_backup.html,/survival-kit/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/articles_new.html,/survival-kit/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/assessment.html,/teams/assessment/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/book.html,/book/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/book_backup.html,/book/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/book_new.html,/book/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/branch.html,/teams/development-practices/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/branch_backup.html,/teams/development-practices/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/branch_new.html,/teams/development-practices/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/buildly-intro.html,/about/partners/buildly/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/gpt-access.html,/teams/ai-coach/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/index.html,/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/index_backup.html,/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/index_backup_20251215.html,/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/index_clean.html,/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/index_new_funnel.html,/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/portfolio-details.html,/teams/case-studies/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/portfolio-details_new.html,/teams/case-studies/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/presentation.html,/teams/presentations/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/primer.html,/teams/primer/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/rad-process-guide.html,/teams/rad-process/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/starter-kit.html,/survival-kit/,proposed; approval required,Preserve until destination exists and equivalence is approved; host redirect support unconfirmed
+/#problem,/teams/,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/index.html#problem,/teams/,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/#what-is-rt,/about/,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/index.html#what-is-rt,/about/,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/#buildly,/about/partners/buildly/,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/index.html#buildly,/about/partners/buildly/,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/#gpt,/teams/ai-coach/,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/index.html#gpt,/teams/ai-coach/,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/#about,/about/,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/index.html#about,/about/,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/#features,/teams/,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/index.html#features,/teams/,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/#partners,/about/#partners,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/index.html#partners,/about/#partners,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/#services,/teams/,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/index.html#services,/teams/,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/#pricing,/teams/#pricing,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/index.html#pricing,/teams/#pricing,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/#standup,/teams/#standup,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/index.html#standup,/teams/#standup,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/#presentations,/teams/presentations/,proposed; approval required,Fragment alias or client mapping required; server cannot see hash
+/index.html#presentations,/teams/presentations/,proposed; approval required,Fragment alias or client mapping required; server cannot see hash

@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Survival Kit editor | ForgeWeb</title>
+<style>body{font:16px system-ui;background:#f6f3eb;color:#172923;max-width:1000px;margin:40px auto;padding:0 24px}label{display:block;margin:20px 0 6px;font-weight:600}input,textarea,select{box-sizing:border-box;width:100%;padding:12px;border:1px solid #718579;border-radius:6px;font:inherit;background:white;color:inherit}textarea{min-height:120px}#body{min-height:460px;font:15px/1.6 monospace}button,a{display:inline-block;margin:16px 15px 16px 0}button{padding:12px 24px;background:#24634b;color:white;border:0;border-radius:6px;cursor:pointer}a{color:#24634b}#status{min-height:24px}button:disabled{opacity:.5}</style>
+<p>ForgeWeb / Radical Therapy for Developers</p><h1>Survival Kit drafts</h1><p>Author: <strong>Gregory Lind</strong>. Add your words, save the draft, then preview it. Saving changes only the local preview. Publish sends the selected saved revision to GitHub Pages.</p>
+<label for="posts">Choose an article</label><select id="posts"></select>
+<form id="editor"><label for="title">Title</label><input id="title" required><label for="summary">Short introduction</label><textarea id="summary" required></textarea><label for="body">Article (Markdown)</label><p>Use ## for headings, **bold**, and [link text](https://example.com) for links.</p><textarea id="body" required spellcheck="true"></textarea><button id="save">Save draft & rebuild preview</button><a id="preview" target="_blank" rel="noopener">Preview article ↗</a><a href="/survival-kit/" target="_blank" rel="noopener">Preview Survival Kit ↗</a><p id="status" role="status" aria-live="polite"></p><div id="testinfo" hidden><label for="tested">Actual test date for this walkthrough</label><input id="tested" type="date"></div><button type="button" id="publish" disabled>Publish selected article</button><a href="https://github.com/radicaltherapy/radical/actions/workflows/static.yml" target="_blank" rel="noopener">Check deployment ↗</a></form>
+<script>
+const fields=['title','summary','body'], select=document.querySelector('#posts'), status=document.querySelector('#status'); let articles=[], current, dirty=false;
+const publish=document.querySelector('#publish'),tested=document.querySelector('#tested');
+function show(article){publish.disabled=article.status==='published';document.querySelector('#testinfo').hidden=!article.how_to;tested.value=article.tested||'';current=article;fields.forEach(k=>document.getElementById(k).value=article[k]);document.querySelector('#preview').href='/survival-kit/'+article.slug+'/';dirty=false;status.textContent=article.status==='published'?'Published. Save edits to prepare a new draft.':'Unpublished draft.';}
+async function load(){try{const response=await fetch('/api/survival-kit');if(!response.ok)throw Error('Could not load drafts');articles=await response.json();articles.forEach(a=>select.add(new Option(a.title,a.slug)));show(articles[0]);}catch(e){status.textContent=e.message;}}
+select.onchange=()=>{if(dirty&&!confirm('Discard unsaved changes?')){select.value=current.slug;return;}show(articles.find(a=>a.slug===select.value));};
+fields.forEach(k=>document.getElementById(k).oninput=()=>{dirty=true;publish.disabled=true;status.textContent='Unsaved changes.';});
+window.addEventListener('beforeunload',e=>{if(dirty){e.preventDefault();e.returnValue='';}});
+document.querySelector('#editor').onsubmit=async e=>{e.preventDefault();const button=document.querySelector('#save');button.disabled=true;publish.disabled=true;select.disabled=true;fields.forEach(k=>document.getElementById(k).readOnly=true);status.textContent='Saving draft…';const payload={slug:current.slug,revision:current.revision};fields.forEach(k=>payload[k]=document.getElementById(k).value);try{const response=await fetch('/api/survival-kit',{method:'POST',headers:{'Content-Type':'application/json','X-Editor-Token':'@@TOKEN@@'},body:JSON.stringify(payload)});const result=await response.json();if(!response.ok)throw Error(result.error);Object.assign(current,payload,result,{status:'draft'});publish.disabled=false;select.selectedOptions[0].textContent=current.title;dirty=false;status.textContent='Draft saved. Preview rebuilt. Nothing published.';}catch(error){status.textContent=error.message;}finally{button.disabled=false;select.disabled=false;fields.forEach(k=>document.getElementById(k).readOnly=false);}};
+publish.onclick=async()=>{
+ if(!current||dirty||current.status!=='draft')return;
+ if(current.how_to&&!tested.value){status.textContent='Enter the actual test date before publishing.';return;}
+ if(!confirm('Publish “'+current.title+'” publicly at radicaltherapy.dev/survival-kit/'+current.slug+'/?'))return;
+ const controls=[select,...document.querySelectorAll('form button,form input,form textarea')];
+ controls.forEach(el=>el.disabled=true);status.textContent='Building and pushing the saved revision…';
+ try{
+  const response=await fetch('/api/publish',{method:'POST',headers:{'Content-Type':'application/json','X-Editor-Token':'@@TOKEN@@'},body:JSON.stringify({slug:current.slug,revision:current.revision,confirm:current.slug,tested:tested.value})});
+  const result=await response.json();if(!response.ok)throw Error(result.error);
+  const rows=await (await fetch('/api/survival-kit')).json();Object.assign(current,rows.find(a=>a.slug===current.slug));
+  status.textContent='Pushed '+result.commit.slice(0,8)+'. Check deployment for live status.';
+ }catch(e){status.textContent=e.message}finally{controls.forEach(el=>el.disabled=false);publish.disabled=current.status==='published';}
+};load();
+</script></html>
